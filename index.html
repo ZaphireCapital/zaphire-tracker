@@ -223,6 +223,45 @@ body{font-family:var(--font-body);background:var(--cream);color:var(--navy);min-
 .settings-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--shadow)}
 .settings-card-title{font-size:14px;font-weight:600;margin-bottom:4px}
 .settings-card-sub{font-size:12px;color:var(--slate-light);margin-bottom:16px}
+/* ── Property units setting + Rent Roll ── */
+.pu-stepper{display:inline-flex;align-items:center;border:1px solid var(--border-strong);border-radius:var(--radius);overflow:hidden;background:var(--white)}
+.pu-stepper button{width:38px;height:38px;border:none;background:var(--cream);font-size:18px;color:var(--slate);cursor:pointer}
+.pu-stepper button:hover{background:var(--gold-pale)}
+.pu-stepper input{width:64px;height:38px;border:none;text-align:center;font-family:var(--font-body);font-size:16px;font-weight:600;color:var(--navy);outline:none}
+.pu-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pu-chip{border:1px solid var(--border-strong);border-radius:20px;padding:2px 10px;font-size:12px;color:var(--slate);background:var(--white)}
+.pu-switch{width:40px;height:22px;border-radius:11px;border:none;position:relative;cursor:pointer;flex-shrink:0;transition:background .2s}
+.pu-switch i{position:absolute;top:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:left .2s}
+.units-hint{margin-top:6px;font-size:12px;color:var(--success);background:var(--success-bg);border-radius:8px;padding:6px 10px}
+.rr-stats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:18px}
+.rr-stat{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.rr-stat-l{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--info);font-weight:600}
+.rr-stat-v{font-size:22px;font-weight:600;margin-top:4px;color:var(--navy)}
+.rr-stat-s{font-size:11.5px;color:var(--slate-light)}
+.rr-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:18px}
+.rr-table{width:100%;border-collapse:collapse}
+.rr-table th{background:var(--navy);color:#fff;font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-align:left;padding:10px 12px;font-weight:600}
+.rr-table th:first-child{border-top-left-radius:8px}.rr-table th:last-child{border-top-right-radius:8px}
+.rr-table td{padding:8px 12px;border-bottom:1px solid var(--border);font-size:13.5px;vertical-align:middle}
+.rr-table tr.rr-vac td{background:#fffaf0}
+.rr-in{padding:6px 10px;border:1px solid var(--border-strong);border-radius:8px;font-family:var(--font-body);font-size:13px;color:var(--navy);background:#fff;width:100%;outline:none}
+.rr-in:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.12)}
+.rr-money{display:flex;align-items:center;border:1px solid var(--border-strong);border-radius:8px;background:#fff;overflow:hidden}
+.rr-money:focus-within{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.12)}
+.rr-money span{padding:0 0 0 10px;color:var(--slate-light);font-size:12.5px}
+.rr-money input{border:none;outline:none;padding:6px 10px;text-align:right;width:100%;font-family:var(--font-body);font-size:13px;color:var(--navy)}
+.rr-seg{display:inline-flex;border:1px solid var(--border-strong);border-radius:20px;overflow:hidden}
+.rr-seg button{border:none;background:#fff;padding:4px 12px;font-family:var(--font-body);font-size:12px;font-weight:600;color:var(--slate-light);cursor:pointer}
+.rr-seg button.rr-on-occ{background:var(--success-bg);color:var(--success)}
+.rr-seg button.rr-on-vac{background:var(--warning-bg);color:var(--warning)}
+.rr-type{padding:4px 8px;border-radius:20px;font-family:var(--font-body);font-size:11.5px;font-weight:600;border:1px solid transparent;cursor:pointer;outline:none}
+.rr-type.res{background:var(--info-bg);color:var(--info)}
+.rr-type.com{background:#ede9fe;color:#5b21b6}
+.rr-del{width:26px;height:26px;border-radius:50%;border:none;background:var(--danger-bg);color:var(--danger);cursor:pointer;font-size:12px}
+.rr-table tfoot td{background:var(--gold-pale);font-weight:600;border-bottom:none}
+.rr-ital{font-style:italic;color:var(--slate-light);font-size:11px;font-weight:400}
+.rr-empty{text-align:center;padding:36px 20px;color:var(--slate-light)}
+@media(max-width:1100px){.rr-stats{grid-template-columns:repeat(2,1fr)}}
 .tag-list{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .tag{display:inline-flex;align-items:center;gap:5px;background:#f0ece4;color:var(--slate);padding:4px 10px;border-radius:6px;font-size:12.5px}
 .tag-remove{cursor:pointer;color:var(--slate-light);font-size:13px;background:none;border:none;padding:0;display:flex}
@@ -835,6 +874,17 @@ input[type=file]{display:none}
   .cd-linked-name{font-size:12.5px;font-weight:600;color:var(--navy);line-height:1.2}
   .cd-linked-sub{font-size:10.5px;color:var(--slate-light)}
   /* People edit blocks */
+  .cd-lic-wrap{display:none}.cd-show-lic .cd-lic-wrap{display:block}.cd-show-lic .cd-person-row2{grid-template-columns:1fr 1.3fr 1fr!important}
+  .tpc-dd-agent{display:flex;align-items:center;gap:8px;padding:7px 12px 7px 46px;border-bottom:1px solid var(--border);font-size:12.5px;cursor:pointer}
+  .tpc-dd-agent:hover{background:#fdf7e6}
+  .tpc-dd-agent .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex-shrink:0}
+  .tpc-dd-agent small{color:var(--slate-light)}
+  .tpc-dd-agent .lic{margin-left:auto;font-size:11px;color:var(--info);white-space:nowrap}
+  .tpc-dd-agent .lic.none{color:#a0aec0}
+  .tpc-dd-coonly{padding:6px 12px 6px 46px;font-size:12px;color:var(--slate-light);font-style:italic;border-bottom:1px solid var(--border);cursor:pointer}
+  .tpc-dd-coonly:hover{background:#fdf7e6}
+  .tpc-agentbar{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;color:var(--slate);flex-wrap:wrap}
+  .tpc-agentbar select{border:1px solid var(--border-strong);border-radius:8px;padding:5px 8px;font-family:var(--font-body);font-size:12.5px;background:#fff;color:var(--navy)}
   .cd-person-block{background:#faf9f7;border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin-bottom:8px;position:relative}
   .cd-person-block-del{position:absolute;top:7px;right:9px;background:none;border:none;font-size:16px;color:var(--slate-light);cursor:pointer;line-height:1;padding:0}
   .cd-person-block-del:hover{color:#b91c1c}
@@ -1590,6 +1640,10 @@ input[type=file]{display:none}
               </div>
             </div>
           </div>
+          <!-- RENT ROLL TAB -->
+          <div class="tab-content" id="tab-rentroll">
+            <div id="rrBody" onfocusin="setTyping(true)" onfocusout="setTyping(false)"></div>
+          </div>
           <!-- 3RD PARTY CONTACTS TAB -->
           <div class="tab-content" id="tab-contacts">
             <div class="tpc-body" id="tpcBody">
@@ -1688,6 +1742,9 @@ input[type=file]{display:none}
       <div class="section-header"><div class="section-title">Settings</div></div>
       <p style="color:var(--slate-light);font-size:13.5px;margin-bottom:24px">Changes sync to all team members automatically.</p>
       <div class="settings-grid" id="settingsGrid"></div>
+      <div class="divider"></div>
+      <div class="section-header"><div class="section-title">Property Units</div></div>
+      <div class="settings-card" style="max-width:680px" id="puSettingsCard"></div>
       <div class="divider"></div>
       <div class="section-header"><div class="section-title">Team Members</div></div>
       <div class="settings-card" style="max-width:400px">
@@ -2049,7 +2106,7 @@ input[type=file]{display:none}
       <div class="form-section"><div class="form-section-title">Property & Loan Details</div>
         <div class="form-group form-full" style="margin-bottom:14px"><label class="form-label">Subject Property Address *</label><input class="form-input" type="text" id="f_prop" placeholder="Full property address"></div>
         <div class="form-grid">
-          <div class="form-group"><label class="form-label">Number of Units</label><select class="form-select" id="f_units"><option value="1">1 Unit</option><option value="2">2 Units</option><option value="3">3 Units</option><option value="4">4 Units</option></select></div>
+          <div class="form-group"><label class="form-label">Number of Units</label><select class="form-select" id="f_units" onchange="puUnitsHint()"><option value="1">1 Unit</option><option value="2">2 Units</option><option value="3">3 Units</option><option value="4">4 Units</option></select><div class="units-hint" id="f_unitsHint" style="display:none"></div></div>
           <div class="form-group"><label class="form-label">Property Type</label>
             <select class="form-select" id="f_propType">
               <option value="">Select type…</option>
@@ -2366,7 +2423,8 @@ async function sbSet(key, value) {
   } catch(e) { console.warn('sbSet failed:', e); }
 }
 
-async function syncFromCloud() {
+async function syncFromCloud(fromPoll) {
+  const seq0 = _editSeq;
   try {
     setSync('syncing');
     const [files, conditions, settings, customFields] = await Promise.all([
@@ -2375,6 +2433,8 @@ async function syncFromCloud() {
       sbGet('settings'),
       sbGet('customFields')
     ]);
+    // A local change happened while we were downloading: keep the local data
+    if (fromPoll && (_editSeq !== seq0 || _savePending)) { setSync('ok'); return false; }
     if (files) cache.files = files;
     if (conditions) cache.conditions = conditions;
     if (settings) {
@@ -2412,6 +2472,7 @@ async function syncFromCloud() {
 }
 
 async function syncToCloud() {
+  _editSeq++;
   try {
     setSync('syncing');
     // Auto-purge files older than 30 days from trash
@@ -2606,6 +2667,22 @@ async function saveCustomFields() {
 let userIsTyping = false;
 let typingTimer = null;
 
+// ── Edit protection for the 20-second cloud refresh ──
+// The refresh rebuilds whatever screen you're on. If that happens while you're
+// in a field (or a save hasn't reached the cloud yet), what you typed is lost.
+let _editSeq = 0;        // bumps on every local save, so a refresh that started
+                         // before your change won't overwrite it
+let _savePending = false;
+function userIsEditing() {
+  const a = document.activeElement;
+  if (a && a !== document.body) {
+    const tag = (a.tagName || '').toLowerCase();
+    if (tag === 'textarea' || tag === 'select' || a.isContentEditable) return true;
+    if (tag === 'input' && !['button','submit','checkbox','radio','file','reset','range','color'].includes((a.type||'').toLowerCase())) return true;
+  }
+  if (document.querySelector('.modal-overlay.open')) return true;
+  return false;
+}
 function setTyping(isTyping) {
   userIsTyping = isTyping;
   if (!isTyping) {
@@ -2618,12 +2695,16 @@ function startPolling() {
   syncTimer = setInterval(async () => {
     // Never interrupt the user while they are typing a note
     if (userIsTyping) return;
+    // Don't refresh while a field is focused, a dialog is open, or a save is pending
+    if (userIsEditing() || _savePending) return;
     // Also check if any note textarea has content being typed
     const activeNotes = document.querySelectorAll('.note-add-inline.open textarea');
     for (const ta of activeNotes) {
       if (ta.value.trim().length > 0) return;
     }
-    await syncFromCloud();
+    const applied = await syncFromCloud(true);
+    if (!applied) return;               // skipped: you made a change mid-refresh
+    if (userIsEditing()) return;        // you clicked into a field mid-refresh: don't rebuild under you
     const page = document.querySelector('.page.active')?.id;
     if (page === 'page-dashboard') renderDashboard();
     else if (page === 'page-files') renderFiles();
@@ -2662,6 +2743,7 @@ function showPage(page, fid) {
   if (page === 'filedetail' && fid) {
     fileChanging = (fid !== currentFileId); // track new-file navigation
     if (fileChanging) {
+      condResetForNewFile(); // clear old file's conditions + filters right away
       rsActiveIdx = null;  // reset rate sheet state
       wsData = { income:[], reo:[], liab:[] }; // reset worksheet state
     }
@@ -2692,11 +2774,13 @@ function switchTab(tab, btn) {
   document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
   btn.classList.add('active');
   document.getElementById('tab-' + tab).classList.add('active');
+  if (tab === 'conditions') renderConditionsFromFilter();
   if (tab === 'custom') loadCustomValues();
   if (tab === 'docs') renderDocTab();
   if (tab === 'worksheet') wsInit();
   if (tab === 'ratesheet') rsInit();
   if (tab === 'income') incInit();
+  if (tab === 'rentroll') rrRender();
   if (tab === 'contacts') tpcInit();
   if (tab === 'preapproval') paInit();
   if (tab === 'plinfo') plInfoRender();
@@ -2868,6 +2952,7 @@ function renderFileDetail() {
          <button class="tab-btn" onclick="switchTab('worksheet',this)">Worksheet</button>
          <button class="tab-btn" onclick="switchTab('ratesheet',this)">Rate Sheet</button>
          <button class="tab-btn" onclick="switchTab('income',this)">Income</button>
+         <button class="tab-btn" onclick="switchTab('rentroll',this)">Rent Roll</button>
          <button class="tab-btn" onclick="switchTab('contacts',this)">3rd Party Contacts</button>
          <button class="tab-btn" onclick="switchTab('preapproval',this)">Pre-Approval</button>
          <button class="tab-btn" onclick="switchTab('custom',this)">Additional Info</button>
@@ -2877,6 +2962,7 @@ function renderFileDetail() {
          <button class="tab-btn" onclick="switchTab('worksheet',this)">Worksheet</button>
          <button class="tab-btn" onclick="switchTab('ratesheet',this)">Rate Sheet</button>
          <button class="tab-btn" onclick="switchTab('income',this)">Income</button>
+         <button class="tab-btn" onclick="switchTab('rentroll',this)">Rent Roll</button>
          <button class="tab-btn" onclick="switchTab('contacts',this)">3rd Party Contacts</button>
          <button class="tab-btn" onclick="switchTab('preapproval',this)">Pre-Approval</button>
          <button class="tab-btn" onclick="switchTab('custom',this)">Additional Info</button>
@@ -2907,6 +2993,7 @@ function renderFileDetail() {
   else if (tabName === 'ratesheet')    { rsInit(); }
   else if (tabName === 'worksheet')    { wsInit(); }
   else if (tabName === 'income')       { incInit(); }
+  else if (tabName === 'rentroll')     { rrRender(); }
   else if (tabName === 'contacts')     { tpcInit(); }
   else if (tabName === 'preapproval')  { paInit(); }
   else if (tabName === 'custom')       { loadCustomValues(); }
@@ -2915,6 +3002,19 @@ function renderFileDetail() {
 //                                        
 //  CONDITIONS
 //                                        
+// Called when opening a different file: wipe the previous file's conditions
+// and reset the status / person / UW filters so nothing carries over.
+function condResetForNewFile() {
+  condFilter = 'all';
+  condUWFilterActive = false;
+  document.querySelectorAll('#condFilterBar .filter-btn:not(#condUWFilter)').forEach(b =>
+    b.classList.toggle('active', (b.getAttribute('onclick') || '').includes("setCondFilter('all'")));
+  const uw = document.getElementById('condUWFilter');
+  if (uw) { uw.classList.remove('active'); uw.style.background = ''; uw.style.color = '#7b4f12'; uw.style.borderColor = '#fcd34d'; }
+  const pf = document.getElementById('condPersonFilter'); if (pf) pf.value = '';
+  const el = document.getElementById('condBuckets'); if (el) el.innerHTML = '';
+}
+
 function setCondFilter(val, btn) {
   condFilter = val;
   document.querySelectorAll('#condFilterBar .filter-btn:not(#condUWFilter)').forEach(b=>b.classList.remove('active'));
@@ -3164,7 +3264,7 @@ function openNewFileModal() {
   editingFileId = null;
   document.getElementById('fileModalTitle').textContent = 'New File';
   ['f_b1','f_b2','f_prop','f_bank','f_pp','f_la','f_rate'].forEach(id => document.getElementById(id).value = '');
-  document.getElementById('f_units').value = '1';
+  puPopulateUnits('1');
   document.getElementById('f_propType').value = '';
   pop('f_loanType', cache.settings.loanTypes);
   pop('f_occupancy', cache.settings.occupancyTypes);
@@ -3187,7 +3287,7 @@ function openEditFileModal(fid) {
   document.getElementById('f_pp').value = f.pp||'';
   document.getElementById('f_la').value = f.la||'';
   document.getElementById('f_rate').value = f.rate||'';
-  document.getElementById('f_units').value = f.units||'1';
+  puPopulateUnits(f.units||'1', f);
   document.getElementById('f_propType').value = f.propType||'';
   pop('f_loanType', cache.settings.loanTypes, f.loanType);
   pop('f_occupancy', cache.settings.occupancyTypes, f.occupancy);
@@ -3207,13 +3307,14 @@ async function saveFile() {
     const stageVal = document.getElementById('f_stage')?.value;
     if (stageVal) data.fileStatus = stageVal;
     const i = cache.files.findIndex(x=>x.id===editingFileId);
-    if (i>-1) { Object.assign(cache.files[i], data); await saveFile_kv(cache.files[i]); }
+    if (i>-1) { Object.assign(cache.files[i], data); rrAutoRows(cache.files[i]); await saveFile_kv(cache.files[i]); }
     toast('File updated');
   } else {
     const stageVal = document.getElementById('f_stage')?.value || 'presubmission';
     const f = { id:uid(), ...data, fileStatus: stageVal, crm:{}, customValues:{}, createdAt:new Date().toISOString() };
     cache.files.push(f);
     cache.conditions[f.id] = [];
+    rrAutoRows(f);
     await saveFile_kv(f);
     toast('File created');
   }
@@ -3556,6 +3657,202 @@ function renderSettings() {
   tpcMgrRender();
   renderCFList();
   olRenderSettingsPage();
+  puRenderSettings();
+}
+
+// ═══════════════════════════════════════════════
+//  PROPERTY UNITS SETTING + RENT ROLL
+// ═══════════════════════════════════════════════
+function puMax() { const n = parseInt(cache.settings.maxUnits, 10); return (n >= 1 && n <= 100) ? n : 4; }
+function puAuto() { return cache.settings.rentRollAuto !== false; }
+function puLabel(n) { return n + (n === 1 ? ' Unit' : ' Units'); }
+
+function puRenderSettings() {
+  const el = document.getElementById('puSettingsCard'); if (!el) return;
+  const max = puMax(), auto = puAuto();
+  const chips = Array.from({length: max}, (_, i) => `<span class="pu-chip">${puLabel(i+1)}</span>`).join('');
+  el.innerHTML = `
+    <div class="settings-card-title">Number of Units dropdown</div>
+    <div class="settings-card-sub">Controls how many choices appear in “Number of Units” on New File / Edit File.</div>
+    <label class="form-label" style="display:block;margin-bottom:6px">Highest unit count to offer</label>
+    <div class="pu-stepper">
+      <button type="button" onclick="puSetMax(puMax()-1)">−</button>
+      <input type="number" min="1" max="100" value="${max}" onchange="puSetMax(this.value)">
+      <button type="button" onclick="puSetMax(puMax()+1)">+</button>
+    </div>
+    <div style="font-size:12px;color:var(--slate-light);margin-top:12px">Dropdown will show:</div>
+    <div class="pu-chips">${chips}</div>
+    <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:16px">
+      <div><div style="font-weight:500;font-size:13.5px">Create Rent Roll rows automatically</div>
+      <div style="font-size:12px;color:var(--slate-light)">When units are set on a file, add that many blank rows to its Rent Roll</div></div>
+      <button type="button" class="pu-switch" style="background:${auto?'var(--success)':'#d1d5db'}" onclick="puToggleAuto()"><i style="left:${auto?'20':'2'}px"></i></button>
+    </div>`;
+}
+async function puSetMax(v) {
+  let n = parseInt(v, 10); if (isNaN(n)) n = puMax();
+  n = Math.max(1, Math.min(100, n));
+  cache.settings.maxUnits = n;
+  puRenderSettings();
+  await saveSettings();
+  toast('Unit options updated');
+}
+async function puToggleAuto() {
+  cache.settings.rentRollAuto = !puAuto();
+  puRenderSettings();
+  await saveSettings();
+}
+function puPopulateUnits(selected, f) {
+  const sel = document.getElementById('f_units'); if (!sel) return;
+  const cur = parseInt(selected, 10) || 1;
+  const max = Math.max(puMax(), cur);
+  sel.innerHTML = Array.from({length: max}, (_, i) => `<option value="${i+1}">${puLabel(i+1)}</option>`).join('');
+  sel.value = String(cur);
+  sel.dataset.fileRows = f && Array.isArray(f.rentRoll) ? f.rentRoll.length : 0;
+  puUnitsHint();
+}
+function puUnitsHint() {
+  const sel = document.getElementById('f_units'), hint = document.getElementById('f_unitsHint');
+  if (!sel || !hint) return;
+  const n = parseInt(sel.value, 10) || 1, have = parseInt(sel.dataset.fileRows || '0', 10);
+  if (!puAuto() || n < 2 || have >= n) { hint.style.display = 'none'; return; }
+  hint.style.display = '';
+  hint.textContent = have
+    ? `✓ ${n - have} more row${n - have === 1 ? '' : 's'} will be added to the Rent Roll (${n} total).`
+    : `✓ Rent Roll tab will be set up with ${n} unit rows (you can still add or remove units there).`;
+}
+
+// ── Rent Roll data ──
+function rrFile() { return (cache.files || []).find(x => x.id === currentFileId); }
+function rrNewRow() { return { id: uid(), name: '', type: 'Residential', rent: 0, occupied: true }; }
+function rrAutoRows(f) {
+  if (!f || !puAuto()) return;
+  const n = parseInt(f.units, 10) || 1;
+  if (n < 2 && !(f.rentRoll && f.rentRoll.length)) return; // single-unit files don't need a rent roll
+  if (!Array.isArray(f.rentRoll)) f.rentRoll = [];
+  while (f.rentRoll.length < n) f.rentRoll.push(rrNewRow());
+}
+function rrNum(v) { const n = parseFloat(String(v == null ? '' : v).replace(/[^0-9.\-]/g, '')); return isNaN(n) ? 0 : n; }
+function rrFmt(n) { return '$' + (n || 0).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+function rrFmt0(n) { return '$' + Math.round(n || 0).toLocaleString('en-US'); }
+function rrTotals(rows) {
+  const t = { units: rows.length, com: 0, res: 0, occ: 0, collected: 0, vacantRent: 0 };
+  rows.forEach(r => {
+    if (r.type === 'Commercial') t.com++; else t.res++;
+    const rent = rrNum(r.rent);
+    if (r.occupied) { t.occ++; t.collected += rent; } else t.vacantRent += rent;
+  });
+  t.potential = t.collected + t.vacantRent;
+  t.pct = t.units ? Math.round(t.occ / t.units * 100) : 0;
+  return t;
+}
+async function rrSave() { await syncToCloud(); }
+
+function rrStatsHtml(t) {
+  return `
+    <div class="rr-stat"><div class="rr-stat-l">Units</div><div class="rr-stat-v">${t.units}</div><div class="rr-stat-s">${t.com} commercial · ${t.res} residential</div></div>
+    <div class="rr-stat"><div class="rr-stat-l">Occupied</div><div class="rr-stat-v" style="color:var(--success)">${t.occ} of ${t.units}</div><div class="rr-stat-s">${t.pct}% occupancy</div></div>
+    <div class="rr-stat"><div class="rr-stat-l">Rent Collected / mo</div><div class="rr-stat-v">${rrFmt0(t.collected)}</div><div class="rr-stat-s">occupied units only</div></div>
+    <div class="rr-stat"><div class="rr-stat-l">Potential Rent / mo</div><div class="rr-stat-v">${rrFmt0(t.potential)}</div><div class="rr-stat-s">incl. ${rrFmt0(t.vacantRent)} vacant (market)</div></div>
+    <div class="rr-stat"><div class="rr-stat-l">Annual (collected)</div><div class="rr-stat-v">${rrFmt0(t.collected * 12)}</div><div class="rr-stat-s">monthly × 12</div></div>`;
+}
+function rrFootHtml(t) {
+  return `<td colspan="3">Totals · ${t.occ} occupied / ${t.units - t.occ} vacant</td>
+    <td style="text-align:right">${rrFmt(t.collected)} <span class="rr-ital">collected</span><br>${rrFmt(t.potential)} <span class="rr-ital">potential</span></td><td colspan="2"></td>`;
+}
+
+function rrRender() {
+  const el = document.getElementById('rrBody'); if (!el) return;
+  const f = rrFile(); if (!f) { el.innerHTML = ''; return; }
+  if (!Array.isArray(f.rentRoll)) f.rentRoll = [];
+  const rows = f.rentRoll, t = rrTotals(rows);
+  const units = parseInt(f.units, 10) || 1;
+  const mismatch = rows.length && rows.length !== units
+    ? `<div style="font-size:12px;color:var(--warning);background:var(--warning-bg);border-radius:8px;padding:7px 12px;margin-bottom:12px">File is set to ${puLabel(units)} but the Rent Roll lists ${rows.length}. Update one so they match.</div>` : '';
+  const body = rows.length ? rows.map((r, i) => {
+    const com = r.type === 'Commercial';
+    return `<tr class="${r.occupied ? '' : 'rr-vac'}">
+      <td style="width:70px"><b>${i + 1}</b></td>
+      <td><input class="rr-in" type="text" value="${esc(r.name)}" placeholder="e.g. Apt 2F or Storefront A" onchange="rrSet('${r.id}','name',this.value)"></td>
+      <td style="width:140px"><select class="rr-type ${com ? 'com' : 'res'}" onchange="rrSet('${r.id}','type',this.value,true)">
+        <option value="Residential"${com ? '' : ' selected'}>Residential</option><option value="Commercial"${com ? ' selected' : ''}>Commercial</option></select></td>
+      <td style="width:180px"><div class="rr-money"><span>$</span><input type="text" inputmode="decimal" value="${rrNum(r.rent) ? rrNum(r.rent).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}) : ''}" placeholder="0.00"
+        onfocus="this.value=this.value.replace(/,/g,'');this.select()" onchange="rrSetRent('${r.id}',this)"></div>
+        ${r.occupied ? '' : '<div class="rr-ital">market rent (vacant)</div>'}</td>
+      <td style="width:200px"><span class="rr-seg"><button type="button" class="${r.occupied ? 'rr-on-occ' : ''}" onclick="rrSet('${r.id}','occupied',true,true)">${r.occupied ? '● ' : ''}Occupied</button><button type="button" class="${r.occupied ? '' : 'rr-on-vac'}" onclick="rrSet('${r.id}','occupied',false,true)">${r.occupied ? '' : '● '}Vacant</button></span></td>
+      <td style="width:44px"><button type="button" class="rr-del" title="Remove unit" onclick="rrDelete('${r.id}')">✕</button></td>
+    </tr>`;
+  }).join('') : `<tr><td colspan="6" class="rr-empty">No units yet. Click <b>+ Add Unit</b> to start the rent roll.</td></tr>`;
+  el.innerHTML = `
+    <div class="rr-stats" id="rrStats">${rrStatsHtml(t)}</div>
+    ${mismatch}
+    <div class="rr-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <div class="section-title">Unit Rent Roll</div>
+        <div style="display:flex;gap:8px"><button class="btn btn-outline btn-sm" onclick="rrPrint()">🖨 Print</button><button class="btn btn-gold btn-sm" onclick="rrAdd()">+ Add Unit</button></div>
+      </div>
+      <div style="overflow-x:auto"><table class="rr-table">
+        <thead><tr><th>Unit #</th><th>Unit Name / Apt #</th><th>Type</th><th>Monthly Rent</th><th>Status</th><th></th></tr></thead>
+        <tbody>${body}</tbody>
+        ${rows.length ? `<tfoot><tr id="rrFoot">${rrFootHtml(t)}</tr></tfoot>` : ''}
+      </table></div>
+    </div>`;
+}
+function rrRefreshTotals() {
+  const f = rrFile(); if (!f) return;
+  const t = rrTotals(f.rentRoll || []);
+  const s = document.getElementById('rrStats'); if (s) s.innerHTML = rrStatsHtml(t);
+  const ft = document.getElementById('rrFoot'); if (ft) ft.innerHTML = rrFootHtml(t);
+}
+async function rrSet(id, field, val, rerender) {
+  const f = rrFile(); if (!f) return;
+  const r = (f.rentRoll || []).find(x => x.id === id); if (!r) return;
+  r[field] = val;
+  if (rerender) rrRender(); else rrRefreshTotals();
+  await rrSave();
+}
+async function rrSetRent(id, input) {
+  const n = rrNum(input.value);
+  input.value = n ? n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}) : '';
+  await rrSet(id, 'rent', n, false);
+}
+async function rrAdd() {
+  const f = rrFile(); if (!f) return;
+  if (!Array.isArray(f.rentRoll)) f.rentRoll = [];
+  f.rentRoll.push(rrNewRow());
+  rrRender();
+  const ins = document.querySelectorAll('#rrBody .rr-in'); if (ins.length) ins[ins.length - 1].focus();
+  await rrSave();
+}
+async function rrDelete(id) {
+  const f = rrFile(); if (!f) return;
+  const i = (f.rentRoll || []).findIndex(x => x.id === id); if (i < 0) return;
+  const r = f.rentRoll[i];
+  if ((r.name || rrNum(r.rent)) && !confirm(`Remove Unit ${i + 1}${r.name ? ' (' + r.name + ')' : ''}?`)) return;
+  f.rentRoll.splice(i, 1);
+  rrRender();
+  await rrSave();
+}
+function rrPrint() {
+  const f = rrFile(); if (!f) return;
+  const rows = f.rentRoll || [], t = rrTotals(rows);
+  const logo = cache.logo ? `<img src="${cache.logo}" style="max-height:52px;object-fit:contain">` : '<strong style="font-size:18px;color:#0a1628">Zaphire Capital</strong>';
+  const trs = rows.map((r, i) => `<tr${r.occupied ? '' : ' style="background:#fffaf0"'}><td>${i + 1}</td><td>${esc(r.name) || '—'}</td><td>${esc(r.type)}</td><td style="text-align:right">${rrFmt(rrNum(r.rent))}${r.occupied ? '' : '<br><i style="color:#718096;font-size:10px">market rent</i>'}</td><td>${r.occupied ? 'Occupied' : 'Vacant'}</td></tr>`).join('');
+  const html = `<!doctype html><html><head><meta charset="utf-8"><title>Rent Roll — ${esc(f.b1 || '')}</title>
+    <style>body{font-family:Arial,sans-serif;color:#0a1628;margin:32px;font-size:12.5px}h1{font-size:20px;margin:16px 0 2px}
+    .sub{color:#4a5568;margin-bottom:16px}table{width:100%;border-collapse:collapse}th{background:#0a1628;color:#fff;text-align:left;padding:8px;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+    td{padding:8px;border-bottom:1px solid #e2ddd4}tfoot td{background:#f5ecd4;font-weight:bold}
+    .stats{display:flex;gap:24px;margin:10px 0 18px}.stats div{font-size:11px;color:#4a5568}.stats b{display:block;font-size:16px;color:#0a1628}</style></head><body>
+    ${logo}<h1>Rent Roll</h1>
+    <div class="sub">${esc([f.b1, f.b2].filter(Boolean).join(' & '))} · ${esc(f.prop || '')}${f.propType ? ' · ' + esc(f.propType) : ''}</div>
+    <div class="stats"><div>Units<b>${t.units}</b></div><div>Occupied<b>${t.occ} of ${t.units}</b></div><div>Collected / mo<b>${rrFmt(t.collected)}</b></div><div>Potential / mo<b>${rrFmt(t.potential)}</b></div><div>Annual (collected)<b>${rrFmt(t.collected * 12)}</b></div></div>
+    <table><thead><tr><th>Unit #</th><th>Unit Name / Apt #</th><th>Type</th><th style="text-align:right">Monthly Rent</th><th>Status</th></tr></thead>
+    <tbody>${trs}</tbody><tfoot><tr><td colspan="3">Totals · ${t.occ} occupied / ${t.units - t.occ} vacant</td><td style="text-align:right">${rrFmt(t.collected)} collected<br>${rrFmt(t.potential)} potential</td><td></td></tr></tfoot></table>
+    <p style="color:#718096;font-size:10.5px;margin-top:18px">Printed ${new Date().toLocaleDateString('en-US')}. Vacant units show estimated market rent and are not included in collected rent.</p>
+    </body></html>`;
+  const pw = window.open('', '_blank', 'width=900,height=1100');
+  if (!pw) { toast('Allow pop-ups to print', 'error'); return; }
+  pw.document.write(html); pw.document.close();
+  pw.onload = () => { pw.focus(); pw.print(); };
 }
 
 // ═══════════════════════════════════════════════
@@ -6222,11 +6519,22 @@ function cdOpenModal(id) {
       ${esc(r.label)}
     </label>`
   ).join('');
+  document.querySelectorAll('#cdRoleChecks input[type=checkbox]').forEach(cb => cb.addEventListener('change', cdSyncLicVis));
+  cdSyncLicVis();
   // Show main tab first
   cdModalTab('main');
   openModal('cdModal');
 }
 
+// Realtor roles get a per-person License # field and an agent picker on files
+const CD_REALTOR_ROLES = ['sellingAgent','listingAgent'];
+function cdIsRealtorSec(key) { return CD_REALTOR_ROLES.includes(key); }
+function cdIsRealtorContact(c) { return (c.roles||[]).some(r => CD_REALTOR_ROLES.includes(r)); }
+function cdSyncLicVis() {
+  const wrap = document.getElementById('cdPeopleBlocks'); if (!wrap) return;
+  const on = CD_REALTOR_ROLES.some(k => document.getElementById('cdRole_'+k)?.checked);
+  wrap.classList.toggle('cd-show-lic', on);
+}
 function cdRenderPeopleBlocks(people) {
   const wrap = document.getElementById('cdPeopleBlocks');
   if (!wrap) return;
@@ -6248,11 +6556,13 @@ function cdAddPersonBlock(data) {
       <div class="form-group" style="margin:0"><label class="form-label" style="font-size:10.5px">Title / Role</label>
         <input class="form-input cd-person-title-inp" placeholder="Agent" style="font-size:12.5px" value="${esc(d.title||'')}"></div>
     </div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+    <div class="cd-person-row2" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
       <div class="form-group" style="margin:0"><label class="form-label" style="font-size:10.5px">Direct Phone</label>
         <input class="form-input cd-person-phone-inp" placeholder="(203) 555-0000" style="font-size:12.5px" value="${esc(cdFmtPhone(d.phone||''))}" oninput="cdPhoneInput(event)"></div>
       <div class="form-group" style="margin:0"><label class="form-label" style="font-size:10.5px">Email</label>
         <input class="form-input cd-person-email-inp" placeholder="jane@firm.com" style="font-size:12.5px" value="${esc(d.email||'')}"></div>
+      <div class="form-group cd-lic-wrap" style="margin:0"><label class="form-label" style="font-size:10.5px">License #</label>
+        <input class="form-input cd-person-lic-inp" placeholder="e.g. 10401234567" style="font-size:12.5px" value="${esc(d.license||'')}"></div>
     </div>`;
   wrap.appendChild(block);
 }
@@ -6272,7 +6582,8 @@ function cdSaveModal() {
     title: block.querySelector('.cd-person-title-inp')?.value.trim()||'',
     phone: block.querySelector('.cd-person-phone-inp')?.value.trim()||'',
     email: block.querySelector('.cd-person-email-inp')?.value.trim()||'',
-  })).filter(p => p.name || p.phone || p.email);
+    license: block.querySelector('.cd-person-lic-inp')?.value.trim()||'',
+  })).filter(p => p.name || p.phone || p.email || p.license);
   // Preserve existing notes from current record
   const existing = id ? (cache.contactDir||[]).find(c=>c.id===id) : null;
   const contact = {
@@ -6369,6 +6680,7 @@ function cdDetailRenderPeople(people) {
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px">
           ${p.phone?`<span style="font-size:11.5px;color:var(--slate)">📞 ${esc(cdFmtPhone(p.phone))}</span>`:''}
           ${p.email?`<span style="font-size:11.5px;color:var(--slate)">✉️ ${esc(p.email)}</span>`:''}
+          ${p.license?`<span style="font-size:11.5px;color:var(--info);background:var(--info-bg);border-radius:6px;padding:0 7px;font-weight:600">🪪 Lic. ${esc(p.license)}</span>`:''}
         </div>
       </div>
     </div>
@@ -6637,6 +6949,17 @@ function tpcInit() {
     const sd=data[sec.key]||{};
     const chip=tpcChip(sd,sec.fields);
     const rows=tpcBuildRows(sec,sd);
+    const linked=sd.contactDirId?(cache.contactDir||[]).find(x=>x.id===sd.contactDirId):null;
+    const pickLabel=linked?[linked.companyName, sd.contactName||''].filter(Boolean).join(' — '):'';
+    let agentBar='';
+    if(linked&&cdIsRealtorSec(sec.key)&&(linked.people||[]).length){
+      const curIdx=(linked.people||[]).findIndex(p=>(p.name||'')===(sd.contactName||''));
+      agentBar=`<div class="tpc-agentbar"><span>Agent at this company:</span>
+        <select onchange="cdPickerFill('${sec.key}','${linked.id}',parseInt(this.value,10))">
+          ${linked.people.map((p,pi)=>`<option value="${pi}"${pi===curIdx?' selected':''}>${esc(p.name||'(no name)')}</option>`).join('')}
+          <option value="-1"${curIdx<0?' selected':''}>Company only (no agent)</option>
+        </select></div>`;
+    }
     return`<div class="tpc-card${sec.full?' tpc-card-full':''}">
       <div class="tpc-card-hdr"><div class="tpc-card-title">${esc(sec.title)}</div>${chip}</div>
       <div class="tpc-picker-row">
@@ -6646,13 +6969,14 @@ function tpcInit() {
             <span class="tpc-picker-icon">🔍</span>
             <input type="text" placeholder="Search contacts…" autocomplete="off"
               oninput="cdPickerSearch(this,'${sec.key}')"
-              onfocus="cdPickerSearch(this,'${sec.key}')"
-              onblur="setTimeout(()=>cdPickerClose('${sec.key}'),180)"
-              id="tpcPicker_${sec.key}">
+              onfocus="this.dataset.prev=this.value;this.value='';cdPickerSearch(this,'${sec.key}')"
+              onblur="setTimeout(()=>{cdPickerClose('${sec.key}');if(!this.value&&this.dataset.prev)this.value=this.dataset.prev;},180)"
+              id="tpcPicker_${sec.key}" value="${esc(pickLabel)}">
           </div>
           <button class="btn btn-outline btn-sm" style="font-size:11px;flex-shrink:0" onclick="cdPickerClear('${sec.key}')">Clear</button>
         </div>
         <div class="tpc-picker-dd" id="tpcDd_${sec.key}" style="display:none"></div>
+        ${agentBar}
       </div>
       <div class="tpc-card-body">${rows}</div>
     </div>`;
@@ -6702,32 +7026,45 @@ function cdPickerSearch(input, secKey) {
       const primaryPhone = c.cellPhone||c.phone;
       const people = (c.people||[]);
       const peopleSub = people.length > 0 ? people.slice(0,2).map(p=>esc(p.name||'')).filter(Boolean).join(', ')+(people.length>2?` +${people.length-2}`:'') : '';
-      return `<div class="tpc-dd-item" onmousedown="cdPickerFill('${secKey}','${c.id}')">
+      const agentMode = cdIsRealtorSec(secKey) && people.length > 0;
+      const sub = agentMode ? `${people.length} agent${people.length===1?'':'s'}` : (peopleSub||esc(c.contactName||''));
+      const head = `<div class="tpc-dd-item" onmousedown="cdPickerFill('${secKey}','${c.id}'${agentMode?',0':''})">
         <div class="tpc-dd-avatar">${initials}</div>
         <div style="flex:1;min-width:0">
           <div class="tpc-dd-name">${esc(c.companyName||c.contactName||'—')}</div>
-          <div class="tpc-dd-sub">${peopleSub||esc(c.contactName||'')}${primaryPhone?' · '+esc(cdFmtPhone(primaryPhone)):''}</div>
+          <div class="tpc-dd-sub">${sub}${primaryPhone?' · '+esc(cdFmtPhone(primaryPhone)):''}</div>
         </div>
         ${roleLabels?`<div class="tpc-dd-role">${roleLabels}</div>`:''}
       </div>`;
+      if (!agentMode) return head;
+      const agents = people.map((p, pi) => `<div class="tpc-dd-agent" onmousedown="cdPickerFill('${secKey}','${c.id}',${pi})">
+          <span class="dot"></span><b>${esc(p.name||'(no name)')}</b>${p.title?`<small>${esc(p.title)}</small>`:''}
+          <span class="lic${p.license?'':' none'}">${p.license?'Lic. '+esc(p.license):'no license on file'}</span></div>`).join('');
+      return head + agents + `<div class="tpc-dd-coonly" onmousedown="cdPickerFill('${secKey}','${c.id}',-1)">Use company only (no agent)</div>`;
     }).join('');
   }
   dd.style.display = '';
 }
 
-function cdPickerFill(secKey, contactId) {
+// personIdx: undefined = old behaviour; >=0 = that agent; -1 = company only
+function cdPickerFill(secKey, contactId, personIdx) {
   const c = (cache.contactDir||[]).find(x=>x.id===contactId);
   if (!c) return;
+  const person = (typeof personIdx === 'number' && personIdx >= 0) ? (c.people||[])[personIdx] : null;
+  const companyOnly = personIdx === -1;
+  const agentName = person ? (person.name||'') : companyOnly ? '' : (c.contactName || (c.people&&c.people[0]?.name)||'');
   // Set the picker input label
   const input = document.getElementById('tpcPicker_' + secKey);
-  if (input) input.value = [c.companyName, c.contactName||(c.people&&c.people[0]?.name)||''].filter(Boolean).join(' — ');
+  if (input) input.value = [c.companyName, agentName].filter(Boolean).join(' — ');
   cdPickerClose(secKey);
   // Fill all matching TPC fields
   const fieldMap = {
-    companyName: c.companyName, contactName: c.contactName || (c.people&&c.people[0]?.name)||'',
+    companyName: c.companyName, contactName: agentName,
     address: c.address, city: c.city, state: c.state, zip: c.zip,
-    compLicense: c.compLicense, contactLicense: c.contactLicense,
-    email: c.email, phone: cdFmtPhone(c.cellPhone||c.phone),
+    compLicense: c.compLicense,
+    contactLicense: person ? (person.license||'') : companyOnly ? '' : c.contactLicense,
+    email: person ? (person.email||c.email) : c.email,
+    phone: cdFmtPhone(person ? (person.phone||c.cellPhone||c.phone||c.workPhone) : (c.cellPhone||c.phone)),
   };
   Object.entries(fieldMap).forEach(([k, val]) => {
     const el = document.getElementById(`tpc_${secKey}_${k}`);
@@ -6739,6 +7076,7 @@ function cdPickerFill(secKey, contactId) {
     if (!f.thirdPartyContacts) f.thirdPartyContacts = {};
     if (!f.thirdPartyContacts[secKey]) f.thirdPartyContacts[secKey] = {};
     f.thirdPartyContacts[secKey].contactDirId = contactId;
+    if (typeof personIdx === 'number') f.thirdPartyContacts[secKey].contactDirPerson = person ? (person.name||'') : '';
   }
   tpcSave();
   // Refresh chip status
@@ -6749,6 +7087,8 @@ function cdPickerFill(secKey, contactId) {
 function cdPickerClear(secKey) {
   const input = document.getElementById('tpcPicker_' + secKey);
   if (input) input.value = '';
+  const tf = cache.files&&cache.files.find(x=>x.id===currentFileId);
+  if (tf && tf.thirdPartyContacts && tf.thirdPartyContacts[secKey]) { delete tf.thirdPartyContacts[secKey].contactDirId; delete tf.thirdPartyContacts[secKey].contactDirPerson; }
   cdPickerClose(secKey);
   // Clear all fields in this card
   const sec = getTpcSections().find(s=>s.key===secKey);
@@ -6820,9 +7160,12 @@ function tpcPrint() {
 // ── Debounced save — buffers all worksheet/rate sheet changes, writes to Supabase once after 1.5s idle ──
 let _debounceSaveTimer = null;
 function debouncedSave() {
+  _editSeq++;
+  _savePending = true;
   clearTimeout(_debounceSaveTimer);
   _debounceSaveTimer = setTimeout(async () => {
     try { await syncToCloud(); } catch(e) { console.warn('Debounced save failed:', e); }
+    finally { _savePending = false; }
   }, 1500);
 }
 // ═══════════════════════════════════════════════
